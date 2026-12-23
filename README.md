@@ -48,8 +48,8 @@ This repository documents my journey from Python fundamentals to advanced Python
 
 ### 03. File Handling
 
-- [✓] Personal Diary
-- [✓] CSV Expense Tracker
+- [ ] Personal Diary
+- [ ] CSV Expense Tracker
 - [ ] JSON Contact Management System
 
 ### 04. Lambda, Map and Filter
