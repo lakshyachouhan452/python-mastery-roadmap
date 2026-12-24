@@ -22,8 +22,8 @@ This repository documents my journey from Python fundamentals to advanced Python
 | --- | --------------------------- | ---------- | ------- |
 | 01  | Object-Oriented Programming | 3          | Completed |
 | 02  | Exception Handling          | 3          | Completed |
-| 03  | File Handling               | 3          | Pending |
-| 04  | Lambda, Map and Filter      | 3          | Pending |
+| 03  | File Handling               | 3          | Working |
+| 04  | Lambda, Map and Filter      | 3          | Completed |
 | 05  | Decorators and Generators   | 3          | Pending |
 | 06  | Iterators                   | 3          | Pending |
 | 07  | Modules and Packages        | 3          | Pending |
