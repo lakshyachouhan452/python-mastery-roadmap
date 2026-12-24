@@ -54,9 +54,9 @@ This repository documents my journey from Python fundamentals to advanced Python
 
 ### 04. Lambda, Map and Filter
 
-- [ ] Number Processor
-- [ ] Student Ranking System
-- [ ] Product Filtering System
+- [✓] Number Processor
+- [✓] Student Ranking System
+- [✓] Product Filtering System
 
 ### 05. Decorators and Generators
 
